@@ -1,0 +1,22 @@
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter configuration
+.jupyter/
+
+# Python environment
+.python-version
+
+# macOS
+.DS_Store
